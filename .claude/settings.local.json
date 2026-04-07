@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/kiril/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/d1b109c9-2911-4e79-9dea-905ad8e5e15c/d74097b5-ac8d-4e5f-b1d3-c25032c44a0c/skills/docx/**)",
+      "Bash(pandoc --track-changes=all \"C:\\\\Users\\\\kiril\\\\Downloads\\\\Задание №2 Технологии разработки приложений на базе фреймворков \\(часть 2 из 2\\) \\(1\\).docx\" -o /tmp/output_task2.md)",
+      "Read(//tmp/**)",
+      "Bash(python \"C:\\\\Users\\\\kiril\\\\AppData\\\\Roaming\\\\Claude\\\\local-agent-mode-sessions\\\\skills-plugin\\\\d1b109c9-2911-4e79-9dea-905ad8e5e15c\\\\d74097b5-ac8d-4e5f-b1d3-c25032c44a0c\\\\skills\\\\docx\\\\scripts\\\\office\\\\unpack.py\" \"C:\\\\Users\\\\kiril\\\\Downloads\\\\Задание №2 Технологии разработки приложений на базе фреймворков \\(часть 2 из 2\\) \\(1\\).docx\" /tmp/unpacked_task2/)",
+      "Bash(python3 \"C:\\\\Users\\\\kiril\\\\AppData\\\\Roaming\\\\Claude\\\\local-agent-mode-sessions\\\\skills-plugin\\\\d1b109c9-2911-4e79-9dea-905ad8e5e15c\\\\d74097b5-ac8d-4e5f-b1d3-c25032c44a0c\\\\skills\\\\docx\\\\scripts\\\\office\\\\unpack.py\" \"C:\\\\Users\\\\kiril\\\\Downloads\\\\Задание №2 Технологии разработки приложений на базе фреймворков \\(часть 2 из 2\\) \\(1\\).docx\" /tmp/unpacked_task2/)",
+      "Bash(git clone:*)",
+      "Bash(npm start:*)",
+      "Bash(xxd /d/frameworks/task2/node_repo/node/config/modules.json)",
+      "Bash(npm test:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
